@@ -29,6 +29,20 @@ I'm a **founder who builds.** Through **[TapCards LLC](https://tapcards.in)** I 
 
 ---
 
+## ⚙️ Beyond the code — I run the whole machine
+
+Most devs stop at "the feature works." I ship it **and keep it alive in production**:
+
+- 🖥️ **Self-hosted infra** — my own HestiaCP server + a managed cPanel fleet, provisioned and maintained by me.
+- 🔀 **Cloudflare tunnels, DNS & edge** — public access, caching and security without exposing origins.
+- ⏱️ **Cron & background workers** — keepalives, schedulers and queue runners that don't silently die (I've debugged the ones that did).
+- 🚀 **Deploys & recovery** — SSH/rsync pipelines, backups and real restores. No "works on my machine."
+- 🏎️ **Real-world performance** — e.g. a store's cached response cut **654 ms → ~11 ms** and its homepage **~41 MB → ~2–3 MB**.
+
+> If it breaks at 2 a.m., it's mine to fix — and that's the part I actually like.
+
+---
+
 ## 🚀 Featured projects
 
 | Project | What it is | Tech |
