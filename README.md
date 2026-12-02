@@ -34,10 +34,12 @@ Through my company **[TapCards LLC](https://tapcards.in)** I design, build, and 
 | Project | What it is | Tech |
 | --- | --- | --- |
 | 💬 **Connect** — [live](https://connect.tapcardss.com) · [case study](https://github.com/Paritosh114/connect-whatsapp-platform) | WhatsApp marketing & automation platform: bulk campaigns, chatbots, a live team inbox, WooCommerce abandoned-cart recovery & order automations, and a public REST API. | PHP · Laravel · Node.js · MySQL |
+| 🧩 **Connect for WooCommerce** — [code](https://github.com/Paritosh114/connect-whatsapp-plugin) | **Open source.** WordPress/WooCommerce plugin wiring store events into WhatsApp — abandoned-cart recovery, order automations, chatbot lookups. | PHP · WooCommerce |
 | 📅 **Flow** — [live](https://flow.tapcardss.com) · [case study](https://github.com/Paritosh114/flow-ai-scheduler) | AI social-media scheduler & automation: multi-platform publishing (FB/IG/X/LinkedIn), AI captions & images, analytics, and an automated SEO blog engine. | PHP · Laravel · AI APIs |
 | 🏍️ **TorqueX** — [live](https://torquexbike.com) · [case study](https://github.com/Paritosh114/torquex-store) | Performance-tuned WooCommerce store: 1,000+ products, custom design system, WebP delivery, full SEO & schema. | WordPress · WooCommerce · PHP |
 | 👁️ **ClearSight AI** — [demo](https://paritosh114.github.io/clearsight-ai/) · [code](https://github.com/Paritosh114/clearsight-ai) | Interactive **AR** experience for diabetic-retinopathy awareness: a procedural 3D eye you rotate, open to reveal the retina, and step inside in AR. | Three.js · WebXR · Vanilla JS |
 | 🎨 **TapCards Studio** — [live](https://tapcards.in) · [case study](https://github.com/Paritosh114/tapcards-studio) | The studio's brand site — a hand-coded WordPress block theme (no page builder) with GSAP/canvas motion and technical SEO. | WordPress · PHP · GSAP |
+| 🌿 **SP Herba World** — [live](https://spherbaworld.com) · [case study](https://github.com/Paritosh114/spherba-world) | A D2C herbal brand I took from label/packaging design to a live store, a Meta shop, and multi-marketplace listings. | WooCommerce · Brand/Packaging |
 | 🗂️ **Workspace** — [live](https://workspace.tapcardss.com) · [case study](https://github.com/Paritosh114/workspace-suite) | All-in-one business suite: Projects, Accounting, HRM, CRM, POS & Products in one dashboard. | PHP · Laravel · MySQL |
 
 > 📝 Each project has a case-study repo with screenshots, features, and the engineering behind it — click the links above.
