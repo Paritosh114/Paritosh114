@@ -2,7 +2,7 @@
 
 # Paritosh Kanada
 
-**Founder of [TapCards LLC](https://tapcards.in).** I take brands, shops and software from first idea to live, and keep them running.
+**Founder, [TapCards LLC](https://tapcards.in).** I take brands, shops and software from first idea to live, and keep them running.
 
 Most businesses hire one team for the brand, another for the website and a third to keep it online. I lead all three, so nothing gets lost between them. I also run my own products: Connect and Flow.
 
